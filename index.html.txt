@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الأكثر مبيعاً</title>
+  <style>
+    body {
+      font-family: "Tajawal", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8f9fa;
+      color: #333;
+      text-align: right;
+    }
+    header {
+      background-color: #004d99;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    header p {
+      margin-top: 5px;
+      font-size: 1.1em;
+    }
+    main {
+      padding: 20px;
+    }
+    section {
+      background-color: #fff;
+      padding: 20px;
+      margin-bottom: 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+    section h2 {
+      color: #004d99;
+      margin-top: 0;
+    }
+    section img {
+      max-width: 100%;
+      border-radius: 6px;
+      margin: 15px 0;
+    }
+    footer {
+      background-color: #004d99;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    footer img {
+      max-width: 120px;
+      display: block;
+      margin: 10px auto;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>الأكثر مبيعاً</h1>
+    <p>السيارات الأكثر مبيعاً من 2020 إلى 2025</p>
+  </header>
+
+  <main>
+    <section id="2025">
+      <h2>2025</h2>
+      <p>حتى الآن، تُظهر البيانات الأولية أن <strong>Toyota RAV4</strong> هي السيارة الأكثر مبيعاً عالميًا لعام 2025.</p>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/2025_Toyota_RAV4.jpg" alt="Toyota RAV4 2025">
+      <p>المصدر: <a href="https://focus2move.com/world-car-market/" target="_blank">Focus2Move</a></p>
+    </section>
+
+    <section id="2024">
+      <h2>2024</h2>
+      <p>شركة <strong>Toyota</strong> تصدرت مبيعات عام 2024 بـ 10.8 مليون مركبة حول العالم، محافظة على المركز الأول.</p>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/f/f0/Toyota_Corolla_Cross_2024.jpg" alt="Toyota 2024">
+      <p>المصدر: <a href="https://www.reuters.com/business/autos-transportation/toyota-sells-108-million-vehicles-2024-remain-worlds-top-selling-automaker-2025-01-30/" target="_blank">Reuters</a></p>
+    </section>
+
+    <section id="2023">
+      <h2>2023</h2>
+      <p>السيارة الأكثر مبيعاً في عام 2023 كانت <strong>Tesla Model Y</strong> ببيع أكثر من 1.2 مليون وحدة عالميًا.</p>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Tesla_Model_Y_2023.jpg" alt="Tesla Model Y 2023">
+      <p>المصدر: <a href="https://roadgenius.com/cars/statistics/sales-by-model/" target="_blank">RoadGenius</a></p>
+    </section>
+
+    <section id="2022">
+      <h2>2022</h2>
+      <p>في عام 2022 تصدرت <strong>Toyota Corolla</strong> المبيعات عالميًا، تلتها Tesla Model 3.</p>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/e/e8/Toyota_Corolla_2022.jpg" alt="Toyota Corolla 2022">
+      <p>المصدر: <a href="https://fiatgroupworld.com/2023/05/03/these-were-the-worlds-top-500-best-selling-cars-in-2022/" target="_blank">Fiat Group World</a></p>
+    </section>
+
+    <section id="2021">
+      <h2>2021</h2>
+      <p>عام 2021 شهد استمرار <strong>Toyota Corolla</strong> كأكثر سيارة مبيعاً حول العالم.</p>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/67/Toyota_Corolla_2021.jpg" alt="Toyota Corolla 2021">
+      <p>المصدر: <a href="https://www.best-selling-cars.com/global-car-sales-worldwide-by-brand/" target="_blank">Best Selling Cars</a></p>
+    </section>
+
+    <section id="2020">
+      <h2>2020</h2>
+      <p>رغم تأثير جائحة كورونا، حافظت <strong>Toyota Corolla</strong> على صدارة السيارات مبيعاً في 2020.</p>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/2020_Toyota_Corolla.jpg" alt="Toyota Corolla 2020">
+      <p>المصدر: <a href="https://www.goodcarbadcar.net/worldwide-car-sales-by-country-all-years/" target="_blank">GoodCarBadCar</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>صُنع بواسطة طلاب جامعة جازان</p>
+    <img src="https://upload.wikimedia.org/wikipedia/en/b/b0/Jazan_University_Logo.png" alt="شعار جامعة جازان">
+  </footer>
+</body>
+</html>
